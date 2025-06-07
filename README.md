@@ -2,7 +2,8 @@
 
 This repository contains system files for use with Javelin's firmware builder.
 
-File names are <System>-<Orthography>.yaml.
+File names are `[Language]-[Layout]-[Orthography].yaml`. If Language and Layout
+are the same, then the form `[Language]-[Orthography].yaml` is used instead.
 
 # Schema
 
@@ -23,9 +24,12 @@ File names are <System>-<Orthography>.yaml.
   presentMask: int?
 ```
 
+- Javelin uses a bit field to represent strokes.
+- KeyDefinitions map input stroke strings to bit fields (e.g. "SKP" -> 0xd) and
+  bit fields back to strings (0xd -> "SKP").
 - Normal keys are defined with `mask != 0`.
-  - Keys with only a single bit defined are used to format a stroke.
-  - Keys with multiple bits defined are used to parse a stroke.
+  - Keys with only a single bit defined are used to format and parse a stroke.
+  - Keys with multiple bits defined are used only to parse a stroke.
 - Separators are defined with `mask == 0`, and `absentMask` and `presentMask` defined.
   - `absentMask` defines what bits mean the separator does not need to be shown. For example, in WSI, `-` does not need to be shown if any of `AO*EU` are present.
   - `presentMask` defines what bits need to be defined for the separator to be shown. For example, in WSI, the enders `FRPBLGTSDZ` will require the separator.
