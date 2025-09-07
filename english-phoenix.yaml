@@ -342,4 +342,7 @@ orthography:
     - suffix: "ability"
       alias: "ibility"
   auto-suffix: []
+  reverse-suffix:
+    - pattern: "^(.+)i$"
+      replacement: "\\1y"
   reverse-auto-suffix: []

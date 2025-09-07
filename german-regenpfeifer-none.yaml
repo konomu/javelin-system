@@ -322,4 +322,5 @@ orthography:
   rules: []
   aliases: []
   auto-suffix: []
+  reverse-suffix: []
   reverse-auto-suffix: []

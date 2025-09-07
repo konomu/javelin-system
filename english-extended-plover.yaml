@@ -360,7 +360,9 @@ orthography:
       replacement: "\\1\\2"
     - pattern: "^(.+)y \\^ial(ly)?$"
       replacement: "\\1ial\\2"
-    - pattern: "^(.+)[iy] \\^if(y(?:ing)?|ie[sd]|ications?)$"
+    - pattern: "^(.+)i \\^if(y(?:ing)?|ie[sd]|ications?)$"
+      replacement: "\\1f\\2"
+    - pattern: "^(.+[aoeui])y \\^if(y(?:ing)?|ie[sd]|ications?)$"
       replacement: "\\1if\\2"
     - pattern: "^(.+)ic \\^ical(ly)?$"
       replacement: "\\1ical\\2"
@@ -410,6 +412,9 @@ orthography:
       suffix: "{^s}"
     - key: "-G"
       suffix: "{^ing}"
+  reverse-suffix:
+    - pattern: "^(.+)i$"
+      replacement: "\\1y"
   reverse-auto-suffix:
     - key: "-Z"
       suppressMask: "-T"

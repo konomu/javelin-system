@@ -70,6 +70,7 @@ Relative offsets are compared to the last point in the previous command.
   rules: [Rule]
   aliases: [Alias]
   auto-suffix: [AutoSuffix]
+  reverse-suffix: [ReverseSuffix]
   reverse-auto-suffix: [ReverseAutoSuffix]
 ```
 
@@ -99,6 +100,13 @@ Relative offsets are compared to the last point in the previous command.
 ```
   key: Stroke
   suppressMask: String
+  pattern: String
+  replacement: String
+```
+
+## ReverseSuffix
+
+```
   pattern: String
   replacement: String
 ```
