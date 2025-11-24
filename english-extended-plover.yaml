@@ -334,7 +334,7 @@ orthography:
       replacement: "\\1ally"
     - pattern: "^(.+[aeioubmnp]l)e \\^ly$"
       replacement: "\\1y"
-    - pattern: "^(.*t)e \\^(a?ry)$"
+    - pattern: "^(.*t)e \\^(?:a?ry)$"
       replacement: "\\1ory"
     - pattern: "^(.+m) \\^tor(il)?y$"
       replacement: "\\1ator\\2y"
