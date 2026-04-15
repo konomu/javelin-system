@@ -1,0 +1,353 @@
+name: "English, Michela System"
+keys:
+  - name: "F"
+    mask: 1
+  - name: "S"
+    mask: 2
+  - name: "C"
+    mask: 4
+  - name: "Z"
+    mask: 8
+  - name: "P"
+    mask: 0x10
+  - name: "N"
+    mask: 0x20
+  - name: "R"
+    mask: 0x40
+  - name: "X"
+    mask: 0x80
+  - name: "I"
+    mask: 0x100
+  - name: "U"
+    mask: 0x200
+  - name: "u"
+    mask: 0x400
+  - name: "i"
+    mask: 0x800
+  - name: "e"
+    mask: 0x1000
+  - name: "a"
+    mask: 0x2000
+  - name: "n"
+    mask: 0x4000
+  - name: "p"
+    mask: 0x8000
+  - name: "z"
+    mask: 0x10000
+  - name: "c"
+    mask: 0x20000
+  - name: "s"
+    mask: 0x40000
+  - name: "f"
+    mask: 0x80000
+
+undo: "U"
+
+layout:
+  - mask: 1
+    name: "F"
+    center: { "x": 0.025, "y": 0.39 }
+    path: [
+      { "c": "m", "p": [0, 0] },
+      { "c": "l", "p": [0.052, 0] },
+      { "c": "l", "p": [0.052, 0.7] },
+      { "c": "l", "p": [0, 0.7] },
+      { "c": "c" }
+    ]
+  - mask: 2
+    name: "S"
+    center: { "x": 0.038, "y": 0.8 }
+    path: [
+      { "c": "m", "p": [0.052, 0] },
+      { "c": "l", "p": [0.077, 0] },
+      { "c": "l", "p": [0.077, 0.9] },
+      { "c": "l", "p": [0, 0.9] },
+      { "c": "l", "p": [0, 0.7] },
+      { "c": "l", "p": [0.052, 0.7] },
+      { "c": "c" }
+    ]
+  - mask: 4
+    name: "C"
+    center: { "x": 0.115, "y": 0.8 }
+    path: [
+      { "c": "m", "p": [0.077, 0] },
+      { "c": "l", "p": [0.128, 0] },
+      { "c": "l", "p": [0.128, 0.54] },
+      { "c": "l", "p": [0.154, 0.54] },
+      { "c": "l", "p": [0.154, 0.9] },
+      { "c": "l", "p": [0.077, 0.9] },
+      { "c": "c" }
+    ]
+  - mask: 8
+    name: "Z"
+    center: { "x": 0.154, "y": 0.39 }
+    path: [
+      { "c": "m", "p": [0.128, 0] },
+      { "c": "l", "p": [0.179, 0] },
+      { "c": "l", "p": [0.179, 0.54] },
+      { "c": "l", "p": [0.128, 0.54] },
+      { "c": "c" }
+    ]
+  - mask: 0x10
+    name: "P"
+    center: { "x": 0.192, "y": 0.8 }
+    path: [
+      { "c": "m", "p": [0.179, 0] },
+      { "c": "l", "p": [0.205, 0] },
+      { "c": "l", "p": [0.205, 0.54] },
+      { "c": "l", "p": [0.231, 0.54] },
+      { "c": "l", "p": [0.231, 0.9] },
+      { "c": "l", "p": [0.154, 0.9] },
+      { "c": "l", "p": [0.154, 0.54] },
+      { "c": "l", "p": [0.179, 0.54] },
+      { "c": "c" }
+    ]
+  - mask: 0x20
+    name: "N"
+    center: { "x": 0.231, "y": 0.39 }
+    path: [
+      { "c": "m", "p": [0.205, 0] },
+      { "c": "l", "p": [0.256, 0] },
+      { "c": "l", "p": [0.256, 0.54] },
+      { "c": "l", "p": [0.205, 0.54] },
+      { "c": "c" }
+    ]
+  - mask: 0x40
+    name: "R"
+    center: { "x": 0.269, "y": 0.8 }
+    path: [
+      { "c": "m", "p": [0.256, 0] },
+      { "c": "l", "p": [0.282, 0] },
+      { "c": "l", "p": [0.282, 0.54] },
+      { "c": "l", "p": [0.308, 0.54] },
+      { "c": "l", "p": [0.308, 0.9] },
+      { "c": "l", "p": [0.231, 0.9] },
+      { "c": "l", "p": [0.231, 0.54] },
+      { "c": "l", "p": [0.256, 0.54] },
+      { "c": "c" }
+    ]
+  - mask: 0x80
+    name: "X"
+    center: { "x": 0.308, "y": 0.39 }
+    path: [
+      { "c": "m", "p": [0.282, 0] },
+      { "c": "l", "p": [0.333, 0] },
+      { "c": "l", "p": [0.333, 0.54] },
+      { "c": "l", "p": [0.282, 0.54] },
+      { "c": "c" }
+    ]
+  - mask: 0x100
+    name: "I"
+    center: { "x": 0.346, "y": 0.8 }
+    path: [
+      { "c": "m", "p": [0.333, 0] },
+      { "c": "l", "p": [0.385, 0] },
+      { "c": "l", "p": [0.385, 0.9] },
+      { "c": "l", "p": [0.308, 0.9] },
+      { "c": "l", "p": [0.308, 0.54] },
+      { "c": "l", "p": [0.333, 0.54] },
+      { "c": "c" }
+    ]
+  - mask: 0x200
+    name: "U"
+    center: { "x": 0.423, "y": 0.8 }
+    path: [
+      { "c": "m", "p": [0.385, 0] },
+      { "c": "l", "p": [0.462, 0] },
+      { "c": "l", "p": [0.462, 0.9] },
+      { "c": "l", "p": [0.385, 0.9] },
+      { "c": "c" }
+    ]
+  - mask: 0x400
+    name: "u"
+    center: { "x": 0.577, "y": 0.8 }
+    path: [
+      { "c": "m", "p": [0.538, 0] },
+      { "c": "l", "p": [0.615, 0] },
+      { "c": "l", "p": [0.615, 0.9] },
+      { "c": "l", "p": [0.538, 0.9] },
+      { "c": "c" }
+    ]
+  - mask: 0x800
+    name: "i"
+    center: { "x": 0.654, "y": 0.8 }
+    path: [
+      { "c": "m", "p": [0.615, 0] },
+      { "c": "l", "p": [0.667, 0] },
+      { "c": "l", "p": [0.667, 0.54] },
+      { "c": "l", "p": [0.692, 0.54] },
+      { "c": "l", "p": [0.692, 0.9] },
+      { "c": "l", "p": [0.615, 0.9] },
+      { "c": "c" }
+    ]
+  - mask: 0x1000
+    name: "e"
+    center: { "x": 0.692, "y": 0.39 }
+    path: [
+      { "c": "m", "p": [0.667, 0] },
+      { "c": "l", "p": [0.718, 0] },
+      { "c": "l", "p": [0.718, 0.54] },
+      { "c": "l", "p": [0.667, 0.54] },
+      { "c": "c" }
+    ]
+  - mask: 0x2000
+    name: "a"
+    center: { "x": 0.731, "y": 0.8 }
+    path: [
+      { "c": "m", "p": [0.718, 0] },
+      { "c": "l", "p": [0.744, 0] },
+      { "c": "l", "p": [0.744, 0.54] },
+      { "c": "l", "p": [0.769, 0.54] },
+      { "c": "l", "p": [0.769, 0.9] },
+      { "c": "l", "p": [0.692, 0.9] },
+      { "c": "l", "p": [0.692, 0.54] },
+      { "c": "l", "p": [0.718, 0.54] },
+      { "c": "c" }
+    ]
+  - mask: 0x4000
+    name: "n"
+    center: { "x": 0.769, "y": 0.39 }
+    path: [
+      { "c": "m", "p": [0.744, 0] },
+      { "c": "l", "p": [0.795, 0] },
+      { "c": "l", "p": [0.795, 0.54] },
+      { "c": "l", "p": [0.744, 0.54] },
+      { "c": "c" }
+    ]
+  - mask: 0x8000
+    name: "p"
+    center: { "x": 0.808, "y": 0.8 }
+    path: [
+      { "c": "m", "p": [0.795, 0] },
+      { "c": "l", "p": [0.821, 0] },
+      { "c": "l", "p": [0.821, 0.54] },
+      { "c": "l", "p": [0.846, 0.54] },
+      { "c": "l", "p": [0.846, 0.9] },
+      { "c": "l", "p": [0.769, 0.9] },
+      { "c": "l", "p": [0.769, 0.54] },
+      { "c": "l", "p": [0.795, 0.54] },
+      { "c": "c" }
+    ]
+  - mask: 0x10000
+    name: "z"
+    center: { "x": 0.846, "y": 0.39 }
+    path: [
+      { "c": "m", "p": [0.821, 0] },
+      { "c": "l", "p": [0.872, 0] },
+      { "c": "l", "p": [0.872, 0.54] },
+      { "c": "l", "p": [0.821, 0.54] },
+      { "c": "c" }
+    ]
+  - mask: 0x20000
+    name: "c"
+    center: { "x": 0.885, "y": 0.8 }
+    path: [
+      { "c": "m", "p": [0.872, 0] },
+      { "c": "l", "p": [0.923, 0] },
+      { "c": "l", "p": [0.923, 0.9] },
+      { "c": "l", "p": [0.846, 0.9] },
+      { "c": "l", "p": [0.846, 0.54] },
+      { "c": "l", "p": [0.872, 0.54] },
+      { "c": "c" }
+    ]
+  - mask: 0x40000
+    name: "s"
+    center: { "x": 0.962, "y": 0.8 }
+    path: [
+      { "c": "m", "p": [0.923, 0] },
+      { "c": "l", "p": [0.949, 0] },
+      { "c": "l", "p": [0.949, 0.7] },
+      { "c": "l", "p": [1, 0.7] },
+      { "c": "l", "p": [1, 0.9] },
+      { "c": "l", "p": [0.923, 0.9] },
+      { "c": "l", "p": [0.923, 0.9] },
+      { "c": "c" }
+    ]
+  - mask: 0x80000
+    name: "f"
+    center: { "x": 0.974, "y": 0.39 }
+    path: [
+      { "c": "m", "p": [0.949, 0] },
+      { "c": "l", "p": [1, 0] },
+      { "c": "l", "p": [1, 0.7] },
+      { "c": "l", "p": [0.949, 0.7] },
+      { "c": "c" }
+    ]
+orthography:
+  rules:
+    - pattern: "^(.*[aeiou]c) \\^ly$"
+      replacement: "\\1ally"
+    - pattern: "^(.+[aeioubmnp]l)e \\^ly$"
+      replacement: "\\1y"
+    - pattern: "^(.*t)e \\^(?:a?ry)$"
+      replacement: "\\1ory"
+    - pattern: "^(.+m) \\^tor(il)?y$"
+      replacement: "\\1ator\\2y"
+    - pattern: "^(.+s)e \\^ar(y|ies)$"
+      replacement: "\\1or\\2"
+    - pattern: "^(.*[naeiou])te? \\^cy$"
+      replacement: "\\1cy"
+    - pattern: "^(.*(?:[sz]h?|x)) \\^s$"
+      replacement: "\\1es"
+    - pattern: "^(.*(?:o[aou]|e[ae]|au|[ilnrt])ch) \\^s$"
+      replacement: "\\1es"
+    - pattern: "^(.+[bcdfghjklmnpqrstvwxz])y \\^s$"
+      replacement: "\\1ies"
+    - pattern: "^(.+)ie \\^ing$"
+      replacement: "\\1ying"
+    - pattern: "^(.+[cdfghlmnpr])y \\^ist$"
+      replacement: "\\1ist"
+    - pattern: "^(.+[bcdfghjklmnpqrstvwxz])y \\^([a-hj-xz].*)$"
+      replacement: "\\1i\\2"
+    - pattern: "^(.+t)e \\^en$"
+      replacement: "\\1ten"
+    - pattern: "^(.+[ae]) \\^e(ns?)$"
+      replacement: "\\1\\2"
+    - pattern: "^(.+)y \\^ial(ly)?$"
+      replacement: "\\1ial\\2"
+    - pattern: "^(.+i) \\^if(y(?:ing)?|ie[sd]|ications?)$"
+      replacement: "\\1f\\2"
+    - pattern: "^(.+[^aoeui])y \\^if(y(?:ing)?|ie[sd]|ications?)$"
+      replacement: "\\1if\\2"
+    - pattern: "^(.+ic) \\^ical(ly)?$"
+      replacement: "\\1al\\2"
+    - pattern: "^(.+olog)y \\^ical(ly)?$"
+      replacement: "\\1ical\\2"
+    - pattern: "^(.*r)y \\^ical(ly|ity)?$"
+      replacement: "\\1ical\\2"
+    - pattern: "^(.*l) \\^(ists?)$"
+      replacement: "\\1\\2"
+    - pattern: "^(.*r)y \\^ity$"
+      replacement: "\\1ity"
+    - pattern: "^(.*l) \\^ity$"
+      replacement: "\\1ity"
+    - pattern: "^(.+rm) \\^tiv(e|ity|ities)$"
+      replacement: "\\1ativ\\2"
+    - pattern: "^(.+)e \\^tiv(e|ity|ities)$"
+      replacement: "\\1ativ\\2"
+    - pattern: "^(.+)y \\^i([sz](?:e(?:[sdr]|rs)?|ing|ations?|ab(?:le|ility)))$"
+      replacement: "\\1i\\2"
+    - pattern: "^(.+al) \\^i([sz](?:e(?:[sdr]|rs)?|ing|ations?|ms?|ab(?:le|ility|ilities)))$"
+      replacement: "\\1i\\2"
+    - pattern: "^(.+ar) \\^i([sz](?:e(?:[sdr]|rs)?|ing|ations?|ms?))$"
+      replacement: "\\1i\\2"
+    - pattern: "^(.*[lmnty]) \\^i([sz](?:e(?:[sdr]|rs)?|ing|ations?|ms?|ab(?:le|ility|ilities)))$"
+      replacement: "\\1i\\2"
+    - pattern: "^(.+)al \\^olog(y|ists?|ical(?:ly)?)$"
+      replacement: "\\1olog\\2"
+    - pattern: "^(.+)([aeo]r) \\^ish$"
+      replacement: "\\1\\2ish"
+    - pattern: "^(.+e)e \\^(e.+)$"
+      replacement: "\\1\\2"
+    - pattern: "^(.+[bcdfghjklmnpqrstuvwxz])e \\^([aeiouy].*)$"
+      replacement: "\\1\\2"
+    - pattern: "^(.*(?:[bcdfghjklmnprstvwxyz]|qu)[aeiou])([bcdfgklmnprtvz]) \\^([aeiouy].*)$"
+      replacement: "\\1\\2\\2\\3"
+  aliases:
+    - suffix: "able"
+      alias: "ible"
+    - suffix: "ability"
+      alias: "ibility"
+  auto-suffix: []
+  reverse-suffix: []
+  reverse-auto-suffix: []
